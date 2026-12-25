@@ -14,7 +14,7 @@ class VexorGoogleAuthPlugin(godot: Godot) : GodotPlugin(godot) {
     companion object {
         private const val REQUEST_GOOGLE_SIGN_IN = 4817
         // Substitua pelo OAuth Client ID do tipo WEB (server client ID), não pelo Android Client ID.
-        private const val SERVER_CLIENT_ID = "423068134057-rrjd0tdhf3ngebug3gohfnfvcn5fogon.apps.googleusercontent.com"
+        private const val SERVER_CLIENT_ID = "423068134057-79go5i17ooqf8b4uapdp3b6m10j69pdc.apps.googleusercontent.com"
     }
 
     override fun getPluginName() = "VexorGoogleAuth"
@@ -32,7 +32,7 @@ class VexorGoogleAuthPlugin(godot: Godot) : GodotPlugin(godot) {
             emitSignal("google_login_error", "Atividade Android indisponível.")
             return
         }
-        if (SERVER_CLIENT_ID.startsWith("423068134057-rrjd0tdhf3ngebug3gohfnfvcn5fogon.apps.googleusercontent.com")) {
+        if (SERVER_CLIENT_ID.startsWith("COLOQUE_")) {
             emitSignal("google_login_error", "Configure o Web Client ID no plugin Android.")
             return
         }
